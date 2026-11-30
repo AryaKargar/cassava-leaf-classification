@@ -1,0 +1,9 @@
+# Install a compatible torch/torchvision pair for your hardware.
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+matplotlib
+Pillow
+jupyterlab

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+kaggle.json
+data/
+train_images/
+test_images/
+train.csv
+label_num_to_disease_map.json
+outputs/
+*.pt
+*.pth
+.DS_Store

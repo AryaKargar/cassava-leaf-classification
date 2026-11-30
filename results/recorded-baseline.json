@@ -1,0 +1,14 @@
+{
+  "status": "historical_saved_notebook_output_not_independently_reproduced",
+  "source": "03_resnet18_training.ipynb original saved output",
+  "model": "resnet18_imagenet1k_v1",
+  "loss_mode": "plain",
+  "training_images": 17117,
+  "validation_images": 4280,
+  "selected_epoch": 7,
+  "validation_accuracy": 0.8051,
+  "macro_f1": 0.660,
+  "majority_validation_accuracy": 0.6150,
+  "recall_by_class_id": {"0": 0.4147, "1": 0.6553, "2": 0.6101, "3": 0.9301, "4": 0.6395},
+  "evaluation_scope": "same_validation_split_used_for_checkpoint_selection_and_reporting"
+}
